@@ -17,6 +17,7 @@ public class RetrofitConfig {
     }
     @Bean
     public FakeStoreCategoryApi fakeStoreCategoryApi (Retrofit retrofit){
+        return.retrofit.create(FakestoreCategoryApi.class);
 
     }
 
